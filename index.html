@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AffordIt — Support / Destek</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1c1a30;
+    --muted: #5b5872;
+    --accent: #3b3a86;
+    --rule: #e5e4f0;
+    --card: #f6f6fb;
+    --maxw: 760px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14131f;
+      --fg: #e9e8f2;
+      --muted: #a3a1b8;
+      --accent: #b9b7ff;
+      --rule: #2b2942;
+      --card: #1d1b2c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 0 20px;
+  }
+  main { max-width: var(--maxw); margin: 0 auto; padding: 56px 0 96px; }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 0 0 6px;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 40px 0 10px;
+    letter-spacing: -0.01em;
+  }
+  h3 { font-size: 1.02rem; margin: 24px 0 6px; }
+  p, li { color: var(--fg); }
+  a { color: var(--accent); }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 0 0 8px; }
+  .lede { color: var(--muted); font-size: 1.05rem; }
+  ul, ol { padding-left: 1.15rem; }
+  li { margin: 4px 0; }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 64px 0;
+  }
+  .lang-divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 72px 0 40px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .lang-divider::before, .lang-divider::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid var(--rule);
+  }
+  .callout {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 20px 0;
+  }
+  .callout p { margin: 0; }
+  .contact code, .contact a { font-weight: 600; }
+  .foot { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+
+  <!-- ============================ ENGLISH ============================ -->
+  <section lang="en">
+    <h1>AffordIt — Support</h1>
+    <p class="lede">Hi! Thanks for using AffordIt. Below you'll find answers to the most common questions and how to reach us.</p>
+
+    <div class="callout">
+      <p><strong>What is AffordIt?</strong> AffordIt is a financial decision simulator that helps you answer one question before you commit to a new installment, loan, or large purchase: "Can I really afford this?" You enter your income, fixed expenses, and current installments, and the app shows how that decision affects your budget and how your available money will change over the coming months.</p>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+
+    <h3>1) How does AffordIt work?</h3>
+    <p>You enter your monthly net income, your fixed expenses (rent, dues, etc.), and your ongoing installments. When you create a new spending/installment scenario, the app simulates the monthly impact of that decision on your budget and shows when your available money will ease up (the break-even point). No account or sign-in is required.</p>
+
+    <h3>2) Is my data safe?</h3>
+    <p>Yes. All the financial information you enter (income, installments, expenses, scenarios) is stored only on your own device. There is no account or login, no bank connection, and this financial data never leaves your device — it is not sent to our servers and no copy is kept in the cloud (e.g., iCloud).</p>
+
+    <h3>3) Does AffordIt use any third-party services or collect data about me?</h3>
+    <p>The financial information you enter is never sent to any third party; it stays on your device. That said, the app uses a few services that process limited technical data to do their job:</p>
+    <ul>
+      <li><strong>Interest rate:</strong> to show the current maximum interest rate, the app downloads a configuration value via Firebase (Google). This request only fetches the rate; none of your financial data is sent.</li>
+      <li><strong>Purchases:</strong> Premium purchase and restore are handled through RevenueCat. This service only processes your purchase/receipt information, your purchase (entitlement) status, and an anonymous user ID and device identifier (IDFV).</li>
+      <li><strong>Analytics/diagnostics:</strong> Google/Firebase analytics components linked into the app may collect anonymous usage and diagnostic data about how the app is used.</li>
+    </ul>
+    <p>This data is used only to run, secure, and improve the app. The financial information you enter is not part of any of it. See our <a href="./privacy-policy.html">Privacy Policy</a> for full details.</p>
+
+    <h3>4) Do I need an internet connection?</h3>
+    <p>The core features (creating scenarios, simulation, the break-even chart) work offline, because your data is kept on your device. Internet is only needed to fetch the current interest rate and to make or restore a Premium purchase.</p>
+
+    <h3>5) What is Premium? Is it a subscription?</h3>
+    <p>Premium is a one-time purchase (Lifetime) — it is not a subscription, so you are never charged again. Premium removes the 5-scenario free limit and lets you create unlimited scenarios.</p>
+
+    <h3>6) What can I use for free?</h3>
+    <p>In the free version you can create up to 5 scenarios. The Break-even analysis/chart is also free; it doesn't require any payment and simply unlocks once you add your active installments.</p>
+
+    <h3>7) How do I restore my purchase?</h3>
+    <p>Tap "Restore Purchases" on the Premium screen inside the app. If you previously purchased with the same Apple ID, your Premium access is restored. Because Lifetime is a one-time payment, you can restore it this way on a new device too.</p>
+
+    <h3>8) How do I delete my data?</h3>
+    <p>You can delete your scenarios and installments one by one inside the app. Since all of your financial data is kept only on your device, removing the app from your device permanently erases that data.</p>
+
+    <h3>9) What is the "break-even point"?</h3>
+    <p>The break-even point is the month when your existing installments end and your available money increases for good. The chart shows visually how your budget will ease up over the coming months.</p>
+
+    <h3>10) Will I get notifications/reminders?</h3>
+    <p>AffordIt can send only local reminders that run on your device (for example, about your installments). There are no remote (push) notifications, and you must grant notification permission for any reminder to appear.</p>
+
+    <h3>11) Why do I see a limit on some screens?</h3>
+    <p>In the free version you can create at most 5 scenarios (you'll see a counter such as "3/5"). Once you reach this limit, you can buy the one-time Premium (Lifetime) to create more. The Break-even analysis is not part of this limit and is free.</p>
+
+    <h2 class="contact">Contact us</h2>
+    <p>For questions, suggestions, or feedback, write to us: <a href="mailto:omerkulahli88@gmail.com">omerkulahli88@gmail.com</a><br>We usually reply within 2-3 business days.</p>
+
+    <p class="foot">App version: 1.0 · AffordIt is a planning and simulation tool; it is not financial or investment advice.</p>
+  </section>
+
+  <div class="lang-divider">Türkçe</div>
+
+  <!-- ============================ TÜRKÇE ============================ -->
+  <section lang="tr">
+    <h1>AffordIt — Destek</h1>
+    <p class="lede">Merhaba! AffordIt'i tercih ettiğin için teşekkürler. Bu sayfada en sık sorulan soruların yanıtlarını ve bize nasıl ulaşabileceğini bulabilirsin.</p>
+
+    <div class="callout">
+      <p><strong>AffordIt nedir?</strong> AffordIt, yeni bir taksit, kredi ya da büyük harcama kararını vermeden önce "bunu gerçekten karşılayabilir miyim?" sorusunu yanıtlamana yardımcı olan bir finansal karar simülatörüdür. Gelirini, sabit giderlerini ve mevcut taksitlerini girersin; uygulama bu kararın bütçene etkisini ve kullanılabilir paranın önümüzdeki aylarda nasıl değişeceğini gösterir.</p>
+    </div>
+
+    <h2>Sık sorulan sorular</h2>
+
+    <h3>1) AffordIt nasıl çalışır?</h3>
+    <p>Aylık net gelirini, sabit giderlerini (kira, aidat vb.) ve devam eden taksitlerini girersin. Yeni bir harcama/taksit senaryosu oluşturduğunda uygulama bu kararın bütçene aylık etkisini simüle eder ve kullanılabilir paranın ne zaman rahatlayacağını (kırılma noktası) gösterir. Hiçbir hesap açman ya da giriş yapman gerekmez.</p>
+
+    <h3>2) Verilerim güvende mi?</h3>
+    <p>Evet. Girdiğin tüm finansal bilgiler (gelir, taksitler, giderler, senaryolar) yalnızca kendi cihazında saklanır. Hesap veya giriş yoktur, banka bağlantısı yoktur ve bu finansal veriler cihazından dışarı çıkmaz; sunucularımıza gönderilmez ve bulutta (ör. iCloud) bir kopyası tutulmaz.</p>
+
+    <h3>3) AffordIt üçüncü taraf servis kullanıyor mu? Hakkımda veri topluyor mu?</h3>
+    <p>Girdiğin finansal bilgiler hiçbir üçüncü tarafa gönderilmez; cihazında kalır. Bununla birlikte uygulama, işlevini yerine getirmek için sınırlı teknik veri işleyen birkaç servis kullanır:</p>
+    <ul>
+      <li><strong>Faiz oranı:</strong> güncel azami faiz oranını gösterebilmek için Firebase (Google) üzerinden bir yapılandırma değeri indirilir. Bu istek yalnızca oranı çeker; finansal verilerinden hiçbiri gönderilmez.</li>
+      <li><strong>Satın alma:</strong> Premium satın alımı ve geri yükleme RevenueCat üzerinden yönetilir. Bu servis yalnızca satın alma/makbuz bilgini, satın alma (hak/entitlement) durumunu ve anonim bir kullanıcı kimliği ile cihaz tanımlayıcısını (IDFV) işler.</li>
+      <li><strong>Analitik/teşhis:</strong> uygulamaya bağlı Google/Firebase analitik bileşenleri, uygulamanın nasıl kullanıldığına dair anonim kullanım ve teşhis verileri toplayabilir.</li>
+    </ul>
+    <p>Bu veriler yalnızca uygulamanın çalışması, güvenliği ve iyileştirilmesi içindir. Girdiğin finansal bilgiler bunların hiçbirine dahil değildir. Ayrıntılı bilgi için <a href="./privacy-policy.html">Gizlilik Politikası</a>'na bakabilirsin.</p>
+
+    <h3>4) İnternet bağlantısı gerekli mi?</h3>
+    <p>Uygulamanın temel özellikleri (senaryo oluşturma, simülasyon, kırılma noktası grafiği) çevrimdışı da çalışır, çünkü verilerin cihazında tutulur. İnternet yalnızca güncel faiz oranını çekmek ve Premium satın alma/geri yükleme işlemleri için gerekir.</p>
+
+    <h3>5) Premium nedir? Abonelik mi?</h3>
+    <p>Premium tek seferlik bir satın alımdır (Lifetime) — abonelik değildir, sana tekrar tekrar ücret yansıtılmaz. Premium ile 5 senaryoluk ücretsiz sınır kalkar ve sınırsız senaryo oluşturabilirsin.</p>
+
+    <h3>6) Ücretsiz sürümde neleri kullanabilirim?</h3>
+    <p>Ücretsiz sürümde 5 senaryoya kadar oluşturabilirsin. Kırılma Noktası analizi/grafiği de ücretsizdir; bir ödeme gerektirmez, yalnızca aktif taksitlerini eklediğinde açılır.</p>
+
+    <h3>7) Satın alımımı nasıl geri yüklerim?</h3>
+    <p>Uygulama içindeki Premium ekranında "Satın Alımları Geri Yükle" butonuna dokun. Daha önce aynı Apple Kimliği ile satın aldıysan Premium erişimin geri yüklenir.</p>
+
+    <h3>8) Verilerimi nasıl silerim?</h3>
+    <p>Senaryolarını ve taksitlerini uygulama içinden tek tek silebilirsin. Tüm finansal verilerin yalnızca cihazında tutulduğu için, uygulamayı cihazından kaldırdığında bu veriler kalıcı olarak silinir.</p>
+
+    <h3>9) "Kırılma noktası" nedir?</h3>
+    <p>Kırılma noktası, mevcut taksitlerinin bitmesiyle kullanılabilir paranın kalıcı olarak arttığı aydır. Grafik, önümüzdeki aylarda bütçenin nasıl rahatlayacağını görsel olarak gösterir.</p>
+
+    <h3>10) Bildirim/hatırlatma alacak mıyım?</h3>
+    <p>AffordIt yalnızca cihazında çalışan yerel hatırlatmalar gönderebilir (örneğin taksitlerinle ilgili). Uzaktan gönderilen (push) bildirim yoktur ve bir hatırlatma alman için bildirim iznini vermen gerekir.</p>
+
+    <h3>11) Neden bazı ekranlarda bir sınır/limit görüyorum?</h3>
+    <p>Ücretsiz sürümde en fazla 5 senaryo oluşturabilirsin. Bu sınıra ulaştığında yeni senaryo oluşturmak için tek seferlik Premium (Lifetime) satın alabilirsin. Kırılma Noktası analizi bu sınıra dahil değildir ve ücretsizdir.</p>
+
+    <h2 class="contact">İletişim</h2>
+    <p>Soru, öneri veya geri bildirimlerin için bize yazabilirsin: <a href="mailto:omerkulahli88@gmail.com">omerkulahli88@gmail.com</a><br>Genellikle 2-3 iş günü içinde yanıt veriyoruz.</p>
+
+    <p class="foot">Uygulama sürümü: 1.0 · AffordIt bir planlama ve simülasyon aracıdır; finansal veya yatırım tavsiyesi değildir.</p>
+  </section>
+
+</main>
+</body>
+</html>
